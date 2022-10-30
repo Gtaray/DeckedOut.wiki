@@ -1,5 +1,3 @@
-# Creating a Deck
-
 This extension adds a new Decks option to your sidebar in Fantasy Grounds, where you can create a new deck like you would any other campaign record.
 
 Decks themselves are made of three things:
