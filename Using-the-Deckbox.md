@@ -14,6 +14,10 @@ In order to use a deck that you've created, you must first add it to the deckbox
 6. Character list. Left or right click on character portraits to open a radial menu with options for dealing and retrieving cards from specific characters See below for more details on these operations
 7. Deck settings. See Settings for more details
 
+# Drag and Drop Operations
+
+The GM has a lot of power to move cards around. They can drag cards from the deck and drop them into their own hand or onto a character's portrait to deal that card. Holding the 'facedown' hotkey (Shift, by default) when dragging a card from the deck will drag the card facedown so the GM can't see it (depending on the deck settings, see below for more information)
+
 # Standard Deck Operations
 
 * **Deal 1 to PCs:** This deals one card to all characters who are currently owned by connected players. Characters that are not controlled by connected players will not receive a card.
