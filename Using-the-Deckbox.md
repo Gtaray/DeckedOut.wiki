@@ -3,7 +3,15 @@ The deckbox is the GM's control panel for managing the cards they give to their 
 # Adding a Deck to the Deckbox
 
 In order to use a deck that you've created, you must first add it to the deckbox. The deckbox can be accessed from the top of the sidebar. To add a deck to the deckbox, drag/drop a deck onto the deckbox. This will load it in for use.
+is the GM's control panel for managing the cards they give to their players. From it the GM can deal cards to one player, all players, or themselves. They can look at players' hands, moves cards between players' hands, return cards to its deck, discard entire hands, and reshuffle decks. 
 
+# Adding a Deck to the Deckbox
+
+In order to use a deck that you've created, you must first add it to the deckbox. The deckbox can be accessed from the top of the sidebar. To add a deck to the deckbox, drag/drop a deck onto the deckbox. This will load it in for use.
+
+# An Important Message About Chat
+
+Due to the way Fantasy G
 # An Important Message About Chat
 
 Due to the way Fantasy Grounds works, any messages in chat that have links to cards are completely read-only. You cannot take cards from chat and put them anywhere else. They exist _only_ as a record.
