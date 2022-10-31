@@ -5,5 +5,6 @@
   * #### [[The Hand]]
 * ### [[The Deckbox]]
   * #### [[Deck Settings]]
+* ### [[Game Options]]
 * ### [[Known Issues]]
 * ### [[Future Features]]
