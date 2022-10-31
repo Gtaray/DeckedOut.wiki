@@ -1,3 +1,3 @@
-## 'Play Facedown' Hotkey
+## 'Play Face Down' Hotkey
 
 ## 'Play and Discard' Hotkey
