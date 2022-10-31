@@ -1,5 +1,10 @@
 Here are a number of important things to know about how Decked Out works:
 
+### Characters
+
+* Characters own cards, not players. So if a character is controlling two characters, they'll see a different hand when they switch between the two identities. 
+* The GM, however, does own cards, rather than each NPC having a unique hand.
+
 ### Cards
 
 * Cards are, at their most basic form, tokens. This means in order to create and use them, you should put them in your FG token's asset folder.
