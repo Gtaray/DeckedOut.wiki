@@ -1,13 +1,17 @@
-The deckbox is the GM's control panel for managing the cards they give to their players. From it the GM can deal cards to one player, all players, or themselves. They can look at players' hands, moves cards between players' hands, return cards to its deck, discard entire hands, and reshuffle decks.
+The deckbox is the GM's control panel for managing the cards they give to their players. From it the GM can deal cards to one player, all players, or themselves. They can look at players' hands, moves cards between players' hands, return cards to its deck, discard entire hands, and reshuffle decks. 
 
 ## Adding a Deck to the Deckbox
 
 In order to use a deck that you've created, you must first add it to the deckbox. The deckbox can be accessed from the top of the sidebar. To add a deck to the deckbox, drag/drop a deck onto the deckbox. This will load it in for use.
 
+![Adding deck to deckbox](https://user-images.githubusercontent.com/1416356/200736964-750f9b37-bc0b-41d7-8051-c798abe6e1de.gif)
+
 ## Deckbox Layout
 
+![Deck Box](https://user-images.githubusercontent.com/1416356/200737332-4c950efb-74e8-4acc-a10d-ae7abbd38beb.jpg)
+
 1. Deck Name
-2. Deck's Card Back. You can left or right click it to open a radial menu with options for viewing the deck and discard pile. You can also click and drag from the deck to draw a random card
+2. Deck's Card Back. You can left or right click it to open a radial menu with options for viewing the deck and discard pile. You can also double click or click and drag from the deck to draw a random card
 3. Number of cards in the deck
 4. Number of cards in the discard pile
 5. Standard deck operations. See below for more details on these operations
@@ -17,6 +21,8 @@ In order to use a deck that you've created, you must first add it to the deckbox
 ## Drag and Drop Operations
 
 The GM has a lot of power to move cards around. They can drag cards from the deck and drop them into their own hand or onto a character's portrait to deal that card. Holding the 'facedown' hotkey (Shift, by default) when dragging a card from the deck will drag the card facedown so the GM can't see it (depending on [[deck settings|Deck Settings]]
+
+![Deckbox generic actions](https://user-images.githubusercontent.com/1416356/200737609-801ce188-37a9-4b24-acd0-edfa96391e4a.gif)
 
 ## Deck Operations
 
@@ -35,5 +41,8 @@ By left or right-clicking a character portrait in the deckbox you bring up a rad
 * **Deal one card:** Deals one card from the current deck to this character
 * **Deal multiple cards:** Deals multiple cards from the current deck to this character
 * **Discard hand:** Discards all cards in the character's hand that come from the current deck
+* **Discard random card:** Discards a random card in the character's hand that comes from the current deck
 * **Reshuffle hand:** Shuffles all cards in the character's hand that come from the current deck, back into the deck
 * **View hand:** Views all cards in the character's hand (including cards not from the current deck)
+
+![Deckbox character actions](https://user-images.githubusercontent.com/1416356/200738140-a9a84c52-2d77-4cdf-9f09-82df46247995.gif)
