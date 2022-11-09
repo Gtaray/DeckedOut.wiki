@@ -58,3 +58,10 @@ This is what it looked like from a players point of view.
 ![image](https://user-images.githubusercontent.com/1416356/200736179-e0afaf92-55d9-4825-8a5c-30d610870d48.png)
 
 By default the GM can see all facedown cards, but there is a [[deck setting|Deck Settings]] to control if the GM can see facedown cards.
+
+## Playing Cards on Images
+
+Because cards are tokens, you can drop them on images. Doing this will place the card on the map, but it won't discard the card from your hand (you can discard with the [[play-and-discard|Game Options#play-and-discard-hotkey]] hotkey. Holding the [[facedown|Game Options#play-face-down-hotkey]] will place the card's back image on the map instead of the card's front image.
+
+![Playing Card on Images](https://user-images.githubusercontent.com/1416356/200740305-9d8dc1c9-7195-4a5d-a635-2aa93c4b8a66.gif)
+
