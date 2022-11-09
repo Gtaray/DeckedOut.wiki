@@ -49,6 +49,12 @@ You can perform a number of functions with cards in your hand
 
 By default everyone can see when cards are played and discarded. If you want to perform an action face down, you can hold [[Shift|Game Options#play-face-down-hotkey]] when drag/dropping the card, or by right clicking and selecting "Put card in chat facedown". Performing an action face down will hide the name and link to the card in chat for anyone not involved in the action.
 
-A card played or discarded facedown will only be visible by the player and the GM. Giving a card facedown will only be seen by the giver, receiver, and the GM.
+A card played or discarded facedown will only be visible by the player and the GM. Giving a card facedown will only be seen by the giver, receiver, and the GM. 
+
+Here is an example of the GM playing cards facedown.
+![Play Card Facedown](https://user-images.githubusercontent.com/1416356/200736235-ea7266ca-d08b-4886-8f84-09ef1543bf23.gif)
+
+This is what it looked like from a players point of view.
+![image](https://user-images.githubusercontent.com/1416356/200736179-e0afaf92-55d9-4825-8a5c-30d610870d48.png)
 
 By default the GM can see all facedown cards, but there is a [[deck setting|Deck Settings]] to control if the GM can see facedown cards.
