@@ -15,24 +15,39 @@ Conversely, the GM has a hand of cards, not individual NPCs.
 You can perform a number of functions with cards in your hand
 
 * **Play:** You can play cards in a number of ways. By default playing card displays a message in chat but does not remove the card from your hand. You can automatically discard a played card by holding [[Control|Game Options#play-and-discard-hotkey]] while playing it.
-  * Double clicking a card
   * Dragging a card and dropping it onto chat
   * Dragging a card and dropping it onto an image
-  * Right click and select "play card" or "play card face down"
+  * Right click and select "Show card in chat" or "Put card in chat face down"
+
+![Play Card From Hand](https://user-images.githubusercontent.com/1416356/200732984-7f3a0341-bfe0-474a-a9f2-4692c5c87597.gif)
 
 * **Discard Card:**
   * Dragging a card and dropping on the discard icon on the left side of your hand window
   * Right click and select "discard card"
 
+![Discard Card From Hand](https://user-images.githubusercontent.com/1416356/200733305-0c9cc83d-8461-4362-8325-640d12a21459.gif)
+
 * **Give Card:** You can give cards to other players or the GM.
   * Drag a card and drop it onto a character portrait, a CT entry, or a character token on a map.
 
+![Giving Card From Hand](https://user-images.githubusercontent.com/1416356/200734008-bb28e075-b72b-49b4-8418-7a568ec187b7.gif)
+
 * **Discard Hand:** This will discard your entire hand of cards back to their respective decks' discard piles.
-  * Right click and select "discard hand"
+  * Right click and select "discard cards from your hand", then select "Discard your whole hand"
+
+![Discard Hand](https://user-images.githubusercontent.com/1416356/200734382-d630624a-eaf6-4d24-921c-0d492ea850a5.gif)
+
+* **Discard a Random Card:** This will discard a random card from your hand.
+  * Right click and select "discard cards from your hand", then select "Discard a card at random from your hand."
+
+![Discard Random Card From Hand](https://user-images.githubusercontent.com/1416356/200735381-76c6f85d-d0b7-4a42-aa38-ae8e97b6ee4c.gif)
+
+* **Shuffle Back Into Deck:** This will shuffle the card back into it's deck.
+  * Right click and select "reshuffle this card back into its deck"
 
 ## Performing Actions Face Down
 
-By default everyone can see when cards are played and discarded. If you want to perform an action face down, you can hold [[Shift|Game Options#play-face-down-hotkey]] when drag/dropping the card. Performing an action face down will hide the name and link to the card in chat for anyone not involved in the action.
+By default everyone can see when cards are played and discarded. If you want to perform an action face down, you can hold [[Shift|Game Options#play-face-down-hotkey]] when drag/dropping the card, or by right clicking and selecting "Put card in chat facedown". Performing an action face down will hide the name and link to the card in chat for anyone not involved in the action.
 
 A card played or discarded facedown will only be visible by the player and the GM. Giving a card facedown will only be seen by the giver, receiver, and the GM.
 
