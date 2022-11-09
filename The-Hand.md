@@ -1,5 +1,9 @@
 Outside of the deckbox, the only other place that cards an exist are in the GM's hand, or in a character's hand. You can toggle visibility for your hand of cards by clicking the hand icon in the sidebar.
 
+The hand is dynamically resizable and will always display your cards at the correct size as you move and resize it.
+
+![Resizing Hand](https://user-images.githubusercontent.com/1416356/200703830-1b411c6d-f8b6-4ce1-a43a-82cce8be7981.gif)
+
 ## Characters, not Players
 
 Characters have a hand of cards, not players. If a player is controlling multiple characters, then they'll see different hands as they switch between their characters.
