@@ -19,7 +19,7 @@ The GM can always peek at cards in a player's hand. By default players cannot pe
 ![Peeking Cards](https://user-images.githubusercontent.com/1416356/202876960-7e6fcca2-9243-465b-a3f7-ffc3803b407d.gif)
 
 ## Deck Settings
-There is a deck setting to control whether cards are dealt face up for face down by default. If 'face down' is selected, then all cards will be dealt face down (even if dealt from the Deckbox quick buttons)
+There is a [[deck setting|https://github.com/Gtaray/DeckedOut/wiki/Deck-Settings#action-visibility-settings]] to control whether cards are dealt face up for face down by default. If 'face down' is selected, then all cards will be dealt face down (even if dealt from the Deckbox quick buttons)
 
 ## Game Options
-There are two game option to control whether players have access to flipping or peeking at cards. There is also a game option to control whether the GM peeking at facedown cards sends a message to chat.
+There are two [[game options|https://github.com/Gtaray/DeckedOut/wiki/Game-Options]] to control whether players have access to flipping or peeking at cards. There is also a game option to control whether the GM peeking at facedown cards sends a message to chat.
