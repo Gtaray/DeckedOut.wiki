@@ -8,6 +8,7 @@ These settings control how chat messages are sent to different people. Each opti
 * The GM and players involved in the action - The GM and the player involved the action can see the full details, but everyone else does not see the card name or link.
 * The players involved in the action - Only the players involved in the action can see the full details. The GM and other players cannot see the card name or link.
 * Can the Gm see cards played facedown? If set to no, then any action performed facedown will be hidden from the GM.
+* Are cards dealt face up for face down by default. If set to face down, then the facedown hotkey won't do anything.
 
 ## Auto Play and Discard Settings
 
