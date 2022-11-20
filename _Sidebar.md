@@ -5,6 +5,7 @@
   * #### [[The Hand]]
 * ### [[The Deckbox]]
   * #### [[Deck Settings]]
+* ### [[Dealing Face-down Cards]]
 * ### [[Game Options]]
 * ### [[Known Issues]]
 * ### [[Future Features]]
