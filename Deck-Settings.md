@@ -14,3 +14,9 @@ These settings control how chat messages are sent to different people. Each opti
 
 * Automatically discard cards played from hands? - If enabled, this will automatically discard any card that is played from a hand, regardless of how it is played.
 * Automatically discard cards played from decks? - If enabled, this will automatically discard any card that is played from a deck, regardless of how it is played.
+
+## Other Settings
+
+* Discarded cards are placed back into the deck? - If enabled, cards from this deck that are discarded will be automatically shuffled back into the deck instead of doing to the discard pile.
+* Can players can discarded cards from chat? - If enabled, players will be allowed to grab cards that are discarded from their chat log and drag the link 
+to their hand. They are only allowed to grab cards in the discard pile. If the card was moved out of the discard pile, the drag/drop operation will fail.
