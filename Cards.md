@@ -2,4 +2,6 @@ Cards are, at their most basic form, tokens. This means that in order to add car
 
 The standard playing card has a height to width ratio of 1.4, which this extension uses exclusively. A good card size to use with this ratio is 250 pixels wide by 350 pixels high. This will leave your cards easy to read. If the cards you're using are simple and have no text, then you could shrink them to 180px by 252px, or even down to 150px by 210px. You can use cards that deviate from the standard 1.4 h/w ratio, but card lists might look a little weird.
 
-Currently cards can exist in one of four places: a deck, the discard pile, a character's hand, or the GM's hand. Any cards in chat or on images are copies that shouldn't be drag/dropped anywhere else.
+Currently cards can exist in one of four places: a deck, the discard pile, a character's hand, or the GM's hand. Any cards on images are copies that can't be drag/dropped anywhere else.
+
+Card links that are placed in chat are special, in that the links won't break when you move cards from place to place, but also GMs can drag/drop these links from chat and it will move the card from its location (in a hand, deck, or discard pile) to wherever it's dropped to. Players can also do this, but only for cards that are discarded, and only if the deck's settings enable this (default is that they can not do this).
