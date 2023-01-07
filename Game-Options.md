@@ -17,3 +17,7 @@ This option configures which modifier key is used to discard a card after playin
 ## Show chat messages when a GM peeks at a card
 
 This option controls whether the GM peeking at face down cards sends a message in chat. Defaults to no.
+
+## Card Tooltip Size
+
+If enabled, this setting controls the size of the tooltip that appear when you hover over a card in your hand.
