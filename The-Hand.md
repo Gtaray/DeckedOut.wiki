@@ -45,6 +45,9 @@ You can perform a number of functions with cards in your hand
 * **Shuffle Back Into Deck:** This will shuffle the card back into it's deck.
   * Right click and select "reshuffle this card back into its deck"
 
+* **Sort:** This will sort the cards in your hand in ascending order first by Deck name, and then by Card name. This groups all cards of the same deck together.
+  * Right click and select "Sort cards alphabetically by deck, then by card name."
+
 ## Performing Actions Face Down
 
 By default everyone can see when cards are played and discarded. If you want to perform an action face down, you can hold [[Shift|Game Options#play-face-down-hotkey]] when drag/dropping the card, or by right clicking and selecting "Put card in chat facedown". Performing an action face down will hide the name and link to the card in chat for anyone not involved in the action.
